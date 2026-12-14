@@ -10,14 +10,15 @@ WM:         Hyprland
 Editor:     Neovim
 Shell:      fish
 
-Currently:  Student @42 and intern SWE @Thales
+Currently:  Student @42 Paris
+Prev:       C++ SWE Intern @Thales
 Location:   Paris, FR
-Languages:  C++23, C , Rust , Python
+Languages:  C++23, C, Rust, Python
 Focus:      Low-latency / HFT, Systems
 
-Status:     Open to Junior C++/Rust Roles
-            -> Available starting Sept 2026
-            -> Possible to relocate
+Status:     Open to Junior C++ / Rust Roles
+            -> Available now
+            -> Open to relocation (EU)
 ```
 <p align="left">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -38,9 +39,9 @@ Status:     Open to Junior C++/Rust Roles
 ```fish
 > spotify
 ```
-<a href="https://kuruae.pythonanywhere.com/link">
+<a href="https://vercel-spotify-ashen.vercel.app/link">
   <img
-    src="https://kuruae.pythonanywhere.com?theme=dark&eq_color=FEC8D8"
+    src="https://vercel-spotify-ashen.vercel.app/"
     alt="Current Spotify Song"
   />
 </a>
